@@ -1,0 +1,53 @@
+:root {
+  /* Palette — Editorial Warm Botanical inspired by the couple's golden-hour photos */
+  --bg-canvas: #FAF6F0;
+  --bg-surface: #FFFFFF;
+  --bg-sand: #F3E9D8;
+  --bg-sand-deep: #E9DBC3;
+  --bg-dark: #231D18;
+  --bg-dark-elevated: #2F261F;
+
+  --text-primary: #2B211A;
+  --text-secondary: #6B5747;
+  --text-muted: #8C7868;
+  --text-on-dark: #FAF6F0;
+  --text-on-dark-muted: #D5C5B2;
+
+  --accent-terracotta: #8C4A27;
+  --accent-terracotta-hover: #6E381B;
+  --accent-terracotta-soft: #F7EAE1;
+  --accent-olive: #3F5228;
+  --accent-olive-hover: #31401E;
+  --accent-olive-soft: #EDF2E7;
+  --accent-gold: #C69B6D;
+  --accent-gold-soft: #F5ECE0;
+
+  --border-subtle: rgba(139, 90, 56, 0.16);
+  --border-strong: rgba(139, 90, 56, 0.30);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', 'Lora', Georgia, serif;
+  --font-serif: 'Lora', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.5rem;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(43, 33, 26, 0.05);
+  --shadow-md: 0 8px 24px rgba(43, 33, 26, 0.08);
+  --shadow-lg: 0 18px 48px rgba(43, 33, 26, 0.14);
+
+  /* Layout */
+  --container-max: 1140px;
+  --nav-height: 72px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 280ms var(--ease-out);
+}

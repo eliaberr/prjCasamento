@@ -1,0 +1,104 @@
+.photoWrap {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: radial-gradient(circle at 50% 40%, #FFFFFF 0%, #F4ECE0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  overflow: hidden;
+}
+
+.photo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 350ms var(--ease-out);
+}
+
+.artWrap {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.innerFrame {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(139, 90, 56, 0.16);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  transition: transform 350ms var(--ease-out);
+}
+
+.emblem {
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 6px 18px rgba(43, 33, 26, 0.08);
+  transition: transform 350ms var(--ease-out);
+}
+
+.artLabel {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.78;
+}
+
+.toneTerracotta {
+  background: radial-gradient(circle at 30% 25%, #FBF1EA 0%, #F0DCCE 100%);
+  color: #7E4122;
+}
+
+.toneCharcoal {
+  background: radial-gradient(circle at 30% 25%, #F5F2EE 0%, #E3DDD5 100%);
+  color: #3E342C;
+}
+
+.toneOlive {
+  background: radial-gradient(circle at 30% 25%, #F3F7EE 0%, #DDE6D2 100%);
+  color: #3B4F25;
+}
+
+.toneGold {
+  background: radial-gradient(circle at 30% 25%, #FBF6EC 0%, #ECDFC6 100%);
+  color: #825E2E;
+}
+
+.toneRose {
+  background: radial-gradient(circle at 30% 25%, #FBF2F0 0%, #EED8D2 100%);
+  color: #8C473F;
+}
+
+.compact {
+  width: 112px;
+  height: 92px;
+  aspect-ratio: auto;
+  padding: 0.5rem;
+  border-radius: var(--radius-md);
+  flex-shrink: 0;
+}
+
+.compact .emblem {
+  width: 54px;
+  height: 54px;
+}
+
+.compact .innerFrame {
+  border-radius: var(--radius-sm);
+}

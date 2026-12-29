@@ -1,62 +1,26 @@
 {
-  "name": "prjcasamento",
-  "version": "0.1.0",
+  "name": "site-casamento-lais-eliabe",
+  "version": "2.0.0",
   "private": true,
-  "dependencies": {
-    "@testing-library/jest-dom": "^5.17.0",
-    "@testing-library/react": "^13.4.0",
-    "@testing-library/user-event": "^13.5.0",
-    "ajv": "^8.17.1",
-    "bootstrap": "^5.3.3",
-    "buffer": "^6.0.3",
-    "jquery": "^3.7.1",
-    "jquery-mask-plugin": "^1.14.16",
-    "pix-utils": "^2.6.0",
-    "prjcasamento": "file:",
-    "qrcode": "^1.5.4",
-    "react": "^18.3.1",
-    "react-bootstrap": "^2.10.4",
-    "react-copy-to-clipboard": "^5.1.0",
-    "react-currency-input-field": "^3.8.0",
-    "react-dom": "^18.3.1",
-    "react-icons": "^5.2.1",
-    "react-input-mask": "^2.0.4",
-    "react-number-format": "^5.4.2",
-    "react-phone-number-input": "^3.4.5",
-    "react-qr-code": "^2.0.15",
-    "react-router": "^6.26.1",
-    "react-router-dom": "^6.26.1",
-    "react-scripts": "5.0.1",
-    "sitelaiseliabe": "file:",
-    "web-vitals": "^2.1.4"
-  },
+  "type": "module",
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject",
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d dist"
   },
-  "eslintConfig": {
-    "extends": [
-      "react-app",
-      "react-app/jest"
-    ]
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+  "dependencies": {
+    "lucide-react": "^0.460.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-qr-code": "^2.0.15",
+    "react-router-dom": "^6.26.2"
   },
   "devDependencies": {
-    "gh-pages": "^6.1.1"
+    "@vitejs/plugin-react": "^4.3.4",
+    "gh-pages": "^6.1.1",
+    "vite": "^5.4.11"
   }
 }

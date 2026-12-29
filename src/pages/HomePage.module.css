@@ -1,0 +1,89 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  background-color: var(--bg-sand);
+}
+
+.heroMedia {
+  width: 100%;
+  background-color: var(--bg-dark);
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.heroImage {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+@media (min-width: 1200px) {
+  .heroImage {
+    max-height: 82vh;
+    width: auto;
+    min-width: 100%;
+    object-fit: cover;
+    object-position: center 45%;
+  }
+}
+
+.welcomeStrip {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 2rem 0;
+}
+
+.welcomeInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1.5rem;
+}
+
+.welcomeCopy {
+  max-width: 620px;
+}
+
+.srOnlyOrVisible {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  font-weight: 600;
+  color: var(--accent-terracotta);
+  line-height: 1.2;
+}
+
+.welcomeQuote {
+  margin: 0.45rem 0 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.96rem;
+  color: var(--text-secondary);
+}
+
+.welcomeActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+@media (min-width: 900px) {
+  .welcomeInner {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+  .welcomeActions {
+    flex-shrink: 0;
+    justify-content: flex-end;
+  }
+}
