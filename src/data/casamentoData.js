@@ -30,6 +30,10 @@ export const CASAMENTO_INFO = {
     merchantCity: 'Itu',
     pixKey: 'eliabe859@gmail.com',
   },
+  desenvolvedor: {
+    nome: 'EL Digital Solution',
+    url: 'https://www.eldigitalsolution.com.br/',
+  },
 };
 
 export const HISTORIA_CAPITULOS = [

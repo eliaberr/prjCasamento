@@ -55,6 +55,17 @@ export default function Footer() {
             Feito com <Heart size={13} className={styles.heart} aria-hidden="true" /> para celebrar
             nosso amor ao lado de quem amamos.
           </p>
+          <p className={styles.credit}>
+            Desenvolvido por{' '}
+            <a
+              href={CASAMENTO_INFO.desenvolvedor.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.creditLink}
+            >
+              {CASAMENTO_INFO.desenvolvedor.nome}
+            </a>
+          </p>
         </div>
       </div>
     </footer>

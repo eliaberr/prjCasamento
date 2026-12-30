@@ -79,3 +79,21 @@
   color: var(--accent-gold);
   fill: var(--accent-gold);
 }
+
+.credit {
+  margin: 0.5rem 0 0;
+  font-size: 0.8125rem;
+  color: var(--text-on-dark-muted);
+}
+
+.creditLink {
+  font-weight: 600;
+  color: var(--bg-sand);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: color var(--transition-fast);
+}
+
+.creditLink:hover {
+  color: var(--accent-gold);
+}
